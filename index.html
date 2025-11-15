@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ตารางเปรียบเทียบ: ผู้ควบคุมงาน vs คณะกรรมการตรวจการจ้าง</title>
+    <!-- โหลด Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- โหลด Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <!-- โหลด Google Fonts (Kanit) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ใช้ฟอนต์ Kanit เป็นหลัก */
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: #f4f7f6;
+        }
+        /* กำหนดขนาดไอคอนเริ่มต้น */
+        [lucide] {
+            width: 20px;
+            height: 20px;
+            stroke-width: 2.5;
+            margin-right: 8px;
+        }
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #f9fafb; /* bg-gray-50 */
+        }
+        tr:nth-child(even) {
+            background-color: #f9fafb; /* bg-gray-50 */
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 md:p-8">
+    
+    <!-- การ์ดตารางเปรียบเทียบ -->
+    <div class="bg-white w-full max-w-6xl rounded-2xl shadow-xl overflow-hidden border border-gray-200 aspect-video flex flex-col">
+        
+        <!-- ส่วนหัวเรื่อง -->
+        <header class="bg-gray-800 text-white p-6 text-center flex-shrink-0">
+            <h1 class="text-2xl md:text-3xl font-bold">เปรียบเทียบบทบาทหน้าที่</h1>
+            <p class="text-lg md:text-xl font-light mt-1">ผู้ควบคุมงาน vs คณะกรรมการตรวจการจ้าง</p>
+        </header>
+        
+        <!-- ส่วนตาราง -->
+        <main class="overflow-x-auto overflow-y-auto flex-grow">
+            <table class="w-full min-w-max text-gray-700">
+                <thead class="text-gray-800">
+                    <tr>
+                        <th class="w-1/4 text-lg font-semibold">หัวข้อเปรียบเทียบ</th>
+                        <th class="w-3/8 text-lg font-semibold text-blue-700">
+                            <div class="flex items-center">
+                                <i data-lucide="hard-hat"></i>
+                                วิศวกร (ผู้ควบคุมงาน)
+                            </div>
+                        </th>
+                        <th class="w-3/8 text-lg font-semibold text-purple-700">
+                             <div class="flex items-center">
+                                <i data-lucide="users"></i>
+                                คณะกรรมการตรวจการจ้าง
+                            </div>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- 1. บทบาทหลัก -->
+                    <tr>
+                        <td class="font-semibold">บทบาทหลัก</td>
+                        <td>👷‍♂️ ผู้แทนด้านเทคนิค (ตาและหู) ประจำหน้างาน</td>
+                        <td>✍️ ผู้แทนด้านสัญญาและนิตินัย (ผู้ตรวจรับ)</td>
+                    </tr>
+                    
+                    <!-- 2. ความรับผิดชอบ -->
+                    <tr>
+                        <td class="font-semibold">ความรับผิดชอบหลัก</td>
+                        <td class="font-bold text-blue-700">📋 "คุมงาน" (Control)</td>
+                        <td class="font-bold text-purple-700">✅ "ตรวจรับงาน" (Inspect & Accept)</td>
+                    </tr>
+
+                    <!-- 3. ก่อนเริ่มก่อสร้าง -->
+                    <tr>
+                        <td class="font-semibold">1. ก่อนเริ่มก่อสร้าง</td>
+                        <td>
+                            <ul class="space-y-1">
+                                <li>🧐 ศึกษาแบบ, สัญญา, Specifications (มยผ.)</li>
+                                <li>🗓️ อนุมัติแผนงาน (Schedule)</li>
+                                <li>🧱 อนุมัติวัสดุ (Material Submittals)</li>
+                            </ul>
+                        </td>
+                        <td>
+                             <ul class="space-y-1">
+                                <li>📜 รับทราบคำสั่งแต่งตั้ง</li>
+                                <li>📄 รับทราบรายละเอียดสัญญาจ้าง</li>
+                            </ul>
+                        </td>
+                    </tr>
+
+                    <!-- 4. ระหว่างก่อสร้าง -->
+                    <tr>
+                        <td class="font-semibold">2. ระหว่างก่อสร้าง</td>
+                        <td>
+                            <ul class="space-y-1">
+                                <li>🏗️ ควบคุมการทำงานรายวัน (Daily Control)</li>
+                                <li>📦 ตรวจสอบวัสดุหน้างาน</li>
+                                <li>🚫 สั่งหยุด/แก้ไข เมื่องานไม่ถูกต้อง</li>
+                                <li>📝 จัดทำรายงานประจำวัน (Daily Report)</li>
+                            </ul>
+                        </td>
+                        <td>
+                            <ul class="space-y-1">
+                                <li>📥 **รับรายงานจากผู้ควบคุมงาน** (สำคัญ)</li>
+                                <li>🕵️‍♂️ ลงพื้นที่ตรวจสอบ (Verify) ตามรายงาน</li>
+                                <li>⏳ พิจารณาปัญหาเชิงสัญญา (เช่น ขอต่อเวลา)</li>
+                            </ul>
+                        </td>
+                    </tr>
+
+                    <!-- 5. เมื่อส่งงวดงาน -->
+                    <tr>
+                        <td class="font-semibold">3. เมื่อผู้รับจ้างส่งงวดงาน</td>
+                        <td>
+                            <ul class="space-y-1">
+                                <li>📐 ตรวจวัดปริมาณและคุณภาพ (ขั้นที่ 1)</li>
+                                <li class="font-bold text-blue-700">👍 **รับรองผลงาน** เพื่อเสนอคณะกรรมการฯ</li>
+                            </ul>
+                        </td>
+                        <td>
+                            <ul class="space-y-1">
+                                <li>🗣️ ประชุมพิจารณารายงานฯ</li>
+                                <li>🚶‍♂️ นัดหมายลงพื้นที่ตรวจสอบ (Site Inspection)</li>
+                                <li class="font-bold text-purple-700">🖋️ **ลงนาม "ตรวจรับ" หรือ "ไม่รับ" งาน**</li>
+                            </ul>
+                        </td>
+                    </tr>
+
+                    <!-- 6. สิ้นสุดโครงการ -->
+                    <tr>
+                        <td class="font-semibold">4. สิ้นสุดโครงการ</td>
+                        <td>
+                            <ul class="space-y-1">
+                                <li>📌 จัดทำรายการแก้ไข (Punch List)</li>
+                                <li>🗺️ ตรวจสอบแบบก่อสร้างจริง (As-Built)</li>
+                                <li>📤 รายงานเสนอตรวจรับงวดสุดท้าย</li>
+                            </ul>
+                        </td>
+                        <td>
+                            <ul class="space-y-1">
+                                <li>💯 ตรวจรับงานงวดสุดท้าย (สมบูรณ์ 100%)</li>
+                                <li>🗂️ รับมอบ As-Built และเอกสารประกัน</li>
+                                <li>🛡️ เริ่มนับระยะเวลาประกันผลงาน (Warranty)</li>
+                            </ul>
+                        </td>
+                    </tr>
+
+                    <!-- 7. ระเบียบ/ข้อบังคับหลัก (แถวที่เพิ่มใหม่) -->
+                    <tr>
+                        <td class="font-semibold">ระเบียบ/ข้อบังคับหลัก</td>
+                        <td>
+                            <ul class="space-y-1">
+                                <li>⚖️ พ.ร.บ. การจัดซื้อจัดจ้างฯ พ.ศ. 2560</li>
+                                <li>📖 <strong>ระเบียบกระทรวงการคลังฯ 2560 (ข้อ 176)</strong></li>
+                                <li>📄 สัญญาจ้างก่อสร้าง</li>
+                                <li>📐 มาตรฐานทางวิศวกรรม (เช่น มยผ., วสท.)</li>
+                                <li>📘 คู่มือปฏิบัติงาน (ของหน่วยงาน)</li>
+                            </ul>
+                        </td>
+                        <td>
+                             <ul class="space-y-1">
+                                <li>⚖️ พ.ร.บ. การจัดซื้อจัดจ้างฯ พ.ศ. 2560</li>
+                                <li>📖 <strong>ระเบียบกระทรวงการคลังฯ 2560 (ข้อ 175)</strong></li>
+                                <li>📄 สัญญาจ้างก่อสร้าง</li>
+                                <li>📑 (อาศัยรายงานของผู้ควบคุมงานเป็นหลัก)</li>
+                            </ul>
+                        </td>
+                    </tr>
+
+                    <!-- 8. ผลลัพธ์/การตัดสินใจ (เดิมคือ 7) -->
+                    <tr class="bg-gray-100 font-bold text-lg">
+                        <td class="font-semibold">ผลลัพธ์หลัก (Key Outcome)</td>
+                        <td class="text-gray-700">
+                             <div class="flex items-center">
+                                <i data-lucide="file-text" class="text-gray-700"></i>
+                                รายงานข้อเท็จจริง (Report)
+                            </div>
+                        </td>
+                        <td class="text-green-600">
+                            <div class="flex items-center">
+                                <i data-lucide="check-check" class="text-green-600"></i>
+                                การตัดสินใจ (Accept / Reject)
+                            </div>
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </main>
+
+    </div>
+
+    <!-- สคริปต์สำหรับเรนเดอร์ไอคอน -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
